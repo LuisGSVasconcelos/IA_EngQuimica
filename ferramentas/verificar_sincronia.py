@@ -82,12 +82,18 @@ def main(planos_dir, silencioso=False):
     problemas, avisos, ok = [], [], 0
     tmp = tempfile.mkdtemp(prefix='sinc_')
 
+    if not os.path.isdir(planos_dir):
+        print(f'ERRO: pasta de planos nao encontrada: {planos_dir}')
+        print('Passe o caminho com --planos ou defina IAI_PLANOS. '
+              'Sem o plano nao ha como conferir sincronia.')
+        return 2
+
     for n, deck in sorted(aulas_com_deck().items()):
         try:
             plano = ler_plano([x for x in glob.glob(
                 os.path.join(planos_dir, f'Plano_Aula_{n}_*.md')) if '_v1_' not in x][0])
         except IndexError:
-            avisos.append((n, 'plano não encontrado — não há como conferir'))
+            problemas.append((n, 'plano não encontrado — não há como conferir a sincronia'))
             continue
 
         # --- round-trip: regenera e compara as telas derivadas do plano
