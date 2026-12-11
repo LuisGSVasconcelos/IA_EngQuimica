@@ -158,10 +158,48 @@ def preencher(tf, linhas, tam=None, prefixo=''):
                 r.font.size = Pt(tam)
 
 
-def limpar_rodapes(slide):
-    for sh in slide.shapes:
-        if sh.has_text_frame and 5.3 < sh.top / 914400 < 6.95:
-            sh.text_frame.text = ''
+def preparar_tela(prs, template_idx):
+    """Clona a tela-modelo e deixa apenas titulo, linha de acento e uma caixa
+    de texto limpa de 10,3" de largura.
+
+    Sem isto, decks com layout de cartoes trazem o cartao do slide clonado —
+    e a referencia e escrita dentro de uma caixa de 2,5", onde nao cabe.
+    """
+    from pptx.util import Inches, Pt as _Pt
+    from pptx.dml.color import RGBColor
+
+    s = clonar(prs, template_idx)
+    tit = caixa(s, 0.80)
+    e_tit = tit._element if tit is not None else None
+
+    # cor do texto: herda do titulo (deck escuro -> branco; deck claro -> tinta)
+    cor = RGBColor(0x1F, 0x2A, 0x37)
+    if tit is not None and tit.text_frame.paragraphs[0].runs:
+        try:
+            c = tit.text_frame.paragraphs[0].runs[0].font.color.rgb
+            if c is not None and (c[0] + c[1] + c[2]) / 3 > 170:
+                cor = RGBColor(0xFF, 0xFF, 0xFF)
+        except Exception:
+            pass
+
+    for sh in list(s.shapes):
+        y = sh.top / 914400
+        h = sh.height / 914400
+        manter = (sh._element is e_tit) or (1.25 < y < 1.75 and h < 0.25)
+        if not manter:
+            sh._element.getparent().remove(sh._element)
+
+    box = s.shapes.add_textbox(Inches(1.5), Inches(2.0), Inches(10.3), Inches(4.4))
+    tf = box.text_frame
+    tf.word_wrap = True
+    p = tf.paragraphs[0]
+    r = p.add_run()
+    r.text = ''
+    r.font.size = _Pt(16)
+    r.font.color.rgb = cor
+    if tit is not None and tit.text_frame.paragraphs[0].runs:
+        r.font.name = tit.text_frame.paragraphs[0].runs[0].font.name
+    return s, tit, box
 
 
 # -------------------------------------------------------------- montagem ----
@@ -181,29 +219,18 @@ def montar(numero, planos_dir, saida=None, verboso=True):
     template = escolher_template(prs)
 
     em_sala = sum(mn for _, _, mn in plano['roteiro'] if mn)
-    s1 = clonar(prs, template)
-    limpar_rodapes(s1)
-    caixa(s1, 0.80).text_frame.text = f'Roteiro — {em_sala} min em sala'
+    s1, tit1, corpo1 = preparar_tela(prs, template)
+    if tit1 is None or corpo1 is None:
+        raise SystemExit(f'aula {numero}: deck sem estrutura de titulo/corpo')
+    tit1.text_frame.text = f'Roteiro — {em_sala} min em sala'
     linhas = [f'{nom} — {mn} min' if mn else nom for _, nom, mn in plano['roteiro']]
     linhas.append(f'Total em sala: {em_sala} min')
-    corpo = caixa(s1, 2.00)
-    if corpo is None:
-        raise SystemExit(f'aula {numero}: deck sem caixa de corpo — layout inesperado')
-    preencher(corpo.text_frame, linhas, tam=16, prefixo='▸  ')
-    band = caixa(s1, 5.50)
-    if band:
-        band.text_frame.text = '⏱  Sequência gerada do plano de aula — não editar à mão'
+    preencher(corpo1.text_frame, linhas, tam=16, prefixo='▸  ')
 
     if plano['bib']:
-        s2 = clonar(prs, template)
-        limpar_rodapes(s2)
-        caixa(s2, 0.80).text_frame.text = 'Referências'
-        corpo2 = caixa(s2, 2.00)
-        if corpo2 is not None:
-            preencher(corpo2.text_frame, plano['bib'], tam=9, prefixo='▸  ')
-        band = caixa(s2, 5.50)
-        if band:
-            band.text_frame.text = '📚  Geradas de ' + plano['arquivo']
+        s2, tit2, corpo2 = preparar_tela(prs, template)
+        tit2.text_frame.text = 'Referências'
+        preencher(corpo2.text_frame, plano['bib'], tam=9, prefixo='▸  ')
 
     if plano['matriz']:
         prs.slides[0].notes_slide.notes_text_frame.text = (
