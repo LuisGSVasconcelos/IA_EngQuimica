@@ -24,7 +24,7 @@ IA_EngQuimica/
 ├── notebooks/                 # Notebooks .ipynb prontos para Colab
 │   ├── aula01_exercicio.ipynb …
 │   └── LabN_*_(Template/Gabarito).ipynb   # Laboratórios
-├── slides/                    # Apresentações .pptx (27 decks, 265 slides)
+├── slides/                    # Apresentações .pptx (27 decks, 319 telas)
 │   ├── Aula_01_*.pptx … Aula_30_*.pptx    # aulas 08, 10 e 12 não têm deck (são labs)
 │   └── pdf/                   # as mesmas 27 apresentações em PDF (para projetar)
 └── professor/                 # Guia do Professor (para quem vai ministrar)
@@ -37,6 +37,36 @@ IA_EngQuimica/
 
 `atualizar-pdfs.sh` mantém `slides/pdf/` sincronizado com `slides/` — converte só os
 decks que mudaram (`--dry-run` para ver, `--todos` para forçar, `--commit` para commitar).
+
+---
+
+## 🔁 Plano de aula → deck: uma fonte só
+
+Os decks têm duas camadas, e só uma delas é escrita à mão:
+
+| Camada | Quem escreve | Como muda |
+|---|---|---|
+| **Base projetada** (gancho, pergunta desafio, pilares, protocolos, prática, tarefa) | à mão, tela a tela | editando o `.pptx` |
+| **Camada gerada** (slide de roteiro dos 100 min + slide de referências) | `ferramentas/compatibilizar_decks.py`, a partir do plano `.md` | **corrigindo o plano e regenerando** |
+
+A camada gerada existe porque bibliografia e cronograma são as duas coisas que mais
+mudam — e eram exatamente as que divergiam entre o material do professor e o publicado.
+Agora elas não são digitadas dentro do `.pptx`: nascem do plano.
+
+```bash
+python ferramentas/compatibilizar_decks.py --aula 20 --planos ../IAI_Aulas
+python ferramentas/compatibilizar_decks.py --todas --planos ../IAI_Aulas
+python ferramentas/verificar_sincronia.py --planos ../IAI_Aulas   # 0 = sincronizado
+./ferramentas/instalar-hook.sh                                    # pre-push hook
+```
+
+`verificar_sincronia.py` regenera as telas derivadas em memória e compara com o que está
+publicado. Se alguém editar o deck à mão, o teste falha — e o hook de pre-push bloqueia.
+Ele também lista todo percentual que aparece perto de nome de empresa: o número precisa
+estar em [`professor/fatos-verificados.md`](professor/fatos-verificados.md), com fonte.
+
+> **Regra:** referência bibliográfica e número de mercado não se digitam no slide. Vêm do
+> plano (bibliografia) ou da lista de fatos verificados. O que não tem fonte não entra.
 
 ---
 
