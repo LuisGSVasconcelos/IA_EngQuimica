@@ -218,7 +218,8 @@ Agregada a partir das 30 aulas. As obras se repetem porque sustentam mais de um 
 - Shardt, Y. *Statistics for Chemical and Process Engineers*. Springer.
 
 **IA em processos industriais**
-- Venkatasubramanian, V. *Artificial Intelligence in Chemical Engineering*.
+- Quantrille, T. E.; Liu, Y. A. *Artificial Intelligence in Chemical Engineering*. San Diego: Academic Press, 1991 (ISBN 978-0-12-569550-3).
+- Venkatasubramanian, V. The promise of artificial intelligence in chemical engineering: is it here, finally? *AIChE Journal*, v. 65, n. 2, p. 466–478, 2019.
 - Chiang, L.; Russell, E.; Braatz, R. *Fault Detection and Diagnosis in Industrial Systems*. Springer.
 
 **Didática e avaliação**
