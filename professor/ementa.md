@@ -149,6 +149,14 @@ consolidação de resultados, ensaio e apresentações finais.
 | Discussão e fechamento | 15 min | O que o resultado significa, o que ele não prova |
 | Tarefa | 10 min | Transferência: mesmo método, outro processo |
 
+A anatomia é a mesma nos 30 planos: `Abertura (10) → Teoria (25) → Prática (40) → Discussão (15) → Fechamento e Tarefa (10)`.
+
+**Exceção única — Aula 28 (ensaio geral):** 120 min, porque o ensaio cronometrado do pitch
+consome 60 min (5 equipes × 12 min) e o feedback por equipe mais os ajustes finais não cabem
+em 20 min. A carga real da disciplina fica, portanto, em 29 × 100 + 120 = **50 h 20 min**.
+As aulas de laboratório (08, 10, 12) e as de projeto (24–27, 29, 30) têm anatomia própria
+descrita no `cronograma.md`, mas todas somam 100 min.
+
 ### Três lentes pedagógicas
 
 O material original usa três lentes para diversificar o formato. Vale a leitura crítica do

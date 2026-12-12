@@ -251,10 +251,20 @@ if __name__ == '__main__':
     ap = argparse.ArgumentParser()
     ap.add_argument('--aula')
     ap.add_argument('--todas', action='store_true')
-    ap.add_argument('--planos', default=os.path.abspath(os.path.join(RAIZ, '..', 'IAI_Aulas')),
-                    help='pasta dos Plano_Aula_NN_*.md')
+    ap.add_argument('--planos', default=None,
+                    help='pasta dos Plano_Aula_NN_*.md (padrao: professor/planos)')
     ap.add_argument('--out-dir', default=None, help='grava em outra pasta (teste)')
     a = ap.parse_args()
+
+    planos = None
+    for c in (a.planos, os.environ.get('IAI_PLANOS'),
+              os.path.join(RAIZ, 'professor', 'planos'),
+              os.path.join(RAIZ, '..', 'IAI_Aulas')):
+        if c and os.path.isdir(c):
+            planos = os.path.abspath(c)
+            break
+    if planos is None:
+        raise SystemExit('pasta de planos nao encontrada: passe --planos ou defina IAI_PLANOS')
 
     aulas = [a.aula] if a.aula else [f'{i:02d}' for i in range(1, 31)]
     for n in aulas:
@@ -265,7 +275,7 @@ if __name__ == '__main__':
                 os.makedirs(a.out_dir, exist_ok=True)
                 saida = os.path.join(a.out_dir, os.path.basename(alvo[0]))
         try:
-            r = montar(n, a.planos, saida)
+            r = montar(n, planos, saida)
             if r.get('pulado'):
                 print(f'  [{n}] pulado: {r["pulado"]}')
         except SystemExit as e:

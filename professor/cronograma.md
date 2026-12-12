@@ -66,7 +66,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — O Engenheiro Químico na Era dos Dados
 1. Teoria (25 min) — Indústria 4.0, PIMS/SCADA e o Papel dos Dados na Engenharia Química
 1. Prática (40 min) — Seu Primeiro Notebook: Dados de Processo no Python
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Colheita (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Se você pudesse perguntar qualquer coisa sobre os 10 mil sensores de uma planta de eteno, o que perguntaria?*
@@ -93,7 +94,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — Dados Reais São Imperfeitos
 1. Teoria (25 min) — Técnicas de Limpeza de Dados Industriais
 1. Prática (40 min) — Mão na Massa: Limpando Dados Reais de Planta
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Se 30% dos dados de um sensor estão corrompidos, você descarta o sensor inteiro ou tenta recuperar? Qual o limite aceitável?*
@@ -120,7 +122,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — O Que o Passado Diz Sobre o Futuro?
 1. Teoria (25 min) — Lags, Médias Móveis e Alinhamento Temporal
 1. Prática (40 min) — Construindo Features para um Reator CSTR
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Se a temperatura de topo agora afeta a composição daqui a 3 minutos, qual o lag ideal? E se o processo tiver atraso de transporte de 7 minutos?*
@@ -147,7 +150,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — Uma Imagem Vale Mil Dados
 1. Teoria (25 min) — O Kit de Ferramentas da EDA
 1. Prática (40 min) — EDA Completa de uma Planta de Destilação
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Se o heatmap mostra correlação zero entre pressão e temperatura, mas a termodinâmica diz que P e T estão relacionadas (gás ideal), o que está errado? Dados? Feature? Escala?*
@@ -174,7 +178,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — Ensinando o Computador a Prever
 1. Teoria (25 min) — Quatro Algoritmos, Uma Missão: Predizer
 1. Prática (40 min) — Treinando e Comparando 4 Modelos
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Se uma árvore de decisão pode desenhar 'degraus' para ajustar qualquer curva, por que não usamos árvores gigantes com profundidade 1000?*
@@ -201,7 +206,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — O Modelo É Bom o Bastante para Operar a Planta?
 1. Teoria (25 min) — Métricas, Overfitting e Validação Cruzada
 1. Prática (40 min) — Validando Modelos como um Engenheiro
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Na engenharia química, errar a composição em 0,5% pode significar produto fora da especificação = R$ 500.000 de perda. Errar a temperatura em 5 °C pode ser uma explosão. Qual métrica captura o **custo** do erro?*
@@ -228,7 +234,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — O Problema que Nenhum Sensor Resolve
 1. Teoria (25 min) — Arquitetura e Projeto de Soft-Sensors
 1. Prática (40 min) — Projetando um Soft-Sensor para Coluna de Destilação
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Se o GC custa R$ 200k + R$ 30k/ano de manutenção, e o soft-sensor custa R$ 10k para desenvolver + R$ 1k/mês de nuvem, qual o payback? E se o erro do soft-sensor for 2% maior que o GC?*
@@ -279,7 +286,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — O Neurônio que Aprende
 1. Teoria (25 min) — Do Neurônio à MLP
 1. Prática (40 min) — MLP para Predição de Composição
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Um neurônio só consegue aprender relações LINEARES. Como 3 neurônios em camada aprendem uma curva? Onde nasce a não-linearidade?*
@@ -330,7 +338,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — O Melhor dos Dois Mundos
 1. Teoria (25 min) — Balanço + ML = Modelo Híbrido
 1. Prática (40 min) — Modelo Híbrido de um CSTR
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *No modelo híbrido, o ML não estima a saída do processo — ele estima um parâmetro físico (k, U). O que acontece com a predição se o ML estimar k com 20% de erro? O balanço de massa 'filtra' o erro ou amplifica?*
@@ -381,7 +390,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — O Tempo Não Para na Planta
 1. Teoria (25 min) — O que Torna um Processo "Dinâmico"?
 1. Prática (40 min) — Dinâmica na Prática
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *A constante de tempo τ de um CSTR é V/F. Se τ = 10 min e o atraso de transporte θ = 15 min, o que acontece quando você tenta controlar a composição com um PID?*
@@ -433,7 +443,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — Encontrando a Agulha no Palheiro Operacional
 1. Teoria (25 min) — Metamodelos e Otimização
 1. Prática (40 min)
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Otimizar o modelo vs otimizar a planta são problemas diferentes. Se o modelo erra em 2%, o ótimo encontrado é confiável?*
@@ -460,7 +471,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — Do Retrovisor ao Para-brisa
 1. Teoria (25 min) — Do PID ao MPC com ML
 1. Prática (40 min)
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *O MPC 'enxerga' 30 min à frente. Se o modelo de predição erra em 10%, o MPC ainda acerta o set-point? O que acontece com a estabilidade?*
@@ -487,7 +499,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — Trocar Cedo ou Tarde?
 1. Teoria (25 min) — RUL: Quanto Tempo Antes da Falha?
 1. Prática (40 min)
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Se a incrustação acelera com o tempo (não-linear), um modelo linear de degradação subestima ou superestima a RUL? Qual o risco financeiro de cada erro?*
@@ -514,7 +527,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — A Agulha no Palheiro de 10.000 Sensores
 1. Teoria (25 min) — Três Formas de Detectar o Diferente
 1. Prática (40 min)
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *1% de alarmes falsos em 10.000 sensores = 100 alarmes/dia. O operador vai ignorar todos em uma semana. Mas se o threshold for alto demais para evitar os falsos alarmes, uma falha real passa despercebida. Como calibrar o threshold sem ter dados rotulados?*
@@ -541,7 +555,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — Por que o Modelo Disse Isso?
 1. Teoria (25 min) — Importância Global e SHAP Local
 1. Prática (40 min)
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Tarefa pós-aula.** Produza um **relatório SHAP completo** para o modelo XGBoost da **coluna de destilação** (`coluna_destilacao_30dias.csv`, pureza do destilado a partir de `[R_refluxo, T_top, P_coluna, vazao_alim]`): 1. **Summary plot** — ranking global e direção de cada feature 2. **Dependence plot** de 3 features (T_top, R_refluxo, vazao_alim) 3. **Waterfall plot** de 2 predições: uma certa (erro < 2%) e uma errada (erro 5%) 4. **Conclusão de consistência física:** o sinal do SHAP de cada feature concorda com a destilação (ex.: R_refluxo alto → maior pureza → SHAP positivo)? 5. **Diagnóstico:** se alguma […]
@@ -566,7 +581,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — O Espelho Digital da Planta
 1. Teoria (25 min) — Arquitetura de um Gêmeo Digital
 1. Prática (40 min)
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Um twin não é uma cópia perfeita — é um modelo que se atualiza com dados em tempo real. Se a planta e o twin discordam por mais de 5% por mais de 1 h, quem está errado: o sensor, o modelo ou a planta? Como decidir se o twin precisa ser retreinado?*
@@ -593,7 +609,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — O Modelo Não Implanta Sozinho
 1. Teoria (25 min) — As Quatro Muralhas da Implantação
 1. Prática (40 min)
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar) — Plano de Implantação de 1 Página
 
 **Pergunta-desafio.** *Custo do retreino mensal = R$ 5.000. Benefício = R$ 3.000/mês. O projeto é viável? O que está faltando nessa conta?*
@@ -620,7 +637,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — Quem Assina a Responsabilidade?
 1. Teoria (25 min) — Viés, Riscos e Ética
 1. Prática (40 min)
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *Quem assina a ART (Anotação de Responsabilidade Técnica) do modelo de IA? O engenheiro de dados, o de processos, ou o gerente da planta? Soa estranho, não? Na engenharia, sempre alguém assina.*
@@ -647,7 +665,8 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 1. Abertura (10 min) — O Engenheiro Químico de Amanhã Já Está Sendo Formado Hoje
 1. Teoria (25 min) — Tendências, Perfil T-Shaped e o Kit de Ferramentas do Futuro
 1. Prática (40 min)
-1. Discussão e Fechamento (15 min)
+1. Discussão (15 min)
+1. Fechamento e Tarefa (10 min) — Síntese, Tarefa Pós-Aula e Ticket de Saída
 1. Tarefa Pós-Aula (Bloom: Criar)
 
 **Pergunta-desafio.** *O EQ que sabe IA vai substituir o que não sabe? Ou a IA vai ampliar a demanda por engenheiros químicos?*
@@ -748,7 +767,7 @@ apresentação e tarefa — o suficiente para dar a aula sem abrir o plano compl
 
 ## Aula 28 — Ensaio e Ajustes de Apresentação
 
-**M6 — Projeto Integrador** · 100 min
+**M6 — Projeto Integrador** · 120 min (sessão estendida: ensaio geral)
 
 **Objetivo.** Capacitar as equipes a entregar uma apresentação final clara, tecnicamente sólida e no tempo — ensaiando o pitch cronometrado, recebendo feedback estruturado (clareza, profundidade, slides, tempo) e realizando os ajustes finais no deck e no roteiro de fala.
 

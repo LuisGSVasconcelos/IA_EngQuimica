@@ -20,7 +20,7 @@ cat > "$HOOK" <<'HOOKEOF'
 #!/usr/bin/env bash
 # Gerado por ferramentas/instalar-hook.sh
 RAIZ="$(git rev-parse --show-toplevel)"
-PLANOS="${IAI_PLANOS:-$(cd "$RAIZ/.." && pwd)/IAI_Aulas}"
+PLANOS="${IAI_PLANOS:-$RAIZ/professor/planos}"
 # git-bash entrega caminho MSYS (/c/...); o python nativo precisa de C:\...
 if command -v cygpath >/dev/null 2>&1; then
     PLANOS="$(cygpath -w "$PLANOS")"
@@ -58,4 +58,4 @@ HOOKEOF
 
 chmod +x "$HOOK"
 echo "hook instalado em .git/hooks/pre-push"
-echo "ele usa IAI_PLANOS se definido; padrao: $(cd "$RAIZ/.." && pwd)/IAI_Aulas"
+echo "ele usa IAI_PLANOS se definido; padrao: $RAIZ/professor/planos"

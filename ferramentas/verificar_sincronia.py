@@ -144,9 +144,19 @@ def main(planos_dir, silencioso=False):
     return 0 if not problemas else 1
 
 
+def resolver_planos(p=None):
+    """Pasta dos planos: --planos > IAI_PLANOS > professor/planos > ../IAI_Aulas."""
+    for c in (p, os.environ.get('IAI_PLANOS'),
+              os.path.join(RAIZ, 'professor', 'planos'),
+              os.path.join(RAIZ, '..', 'IAI_Aulas')):
+        if c and os.path.isdir(c):
+            return os.path.abspath(c)
+    return os.path.abspath(p or os.path.join(RAIZ, 'professor', 'planos'))
+
+
 if __name__ == '__main__':
     ap = argparse.ArgumentParser()
-    ap.add_argument('--planos', default=os.path.abspath(os.path.join(RAIZ, '..', 'IAI_Aulas')))
+    ap.add_argument('--planos', default=None)
     ap.add_argument('-q', '--quiet', action='store_true')
     a = ap.parse_args()
-    sys.exit(main(a.planos, a.quiet))
+    sys.exit(main(resolver_planos(a.planos), a.quiet))
